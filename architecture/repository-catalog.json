@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-03",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 315,
-  "github_repository_count": 212,
+  "registered_record_count": 316,
+  "github_repository_count": 213,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18090,6 +18090,85 @@
           "Actual host eligibility, performance and quality remain unverified."
         ]
       }
+    },
+    {
+      "repository": "magnitudedev/magnitude",
+      "canonical_repository": "magnitudedev/magnitude",
+      "id": "magnitudedev-magnitude",
+      "name": "Magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "requested_source_url": "https://github.com/magnitudedev/magnitude",
+      "layer": "Models and inference",
+      "stage": "shortlisted",
+      "purpose": "Local inference engine with tiered GPU, RAM and SSD placement for supported models and an OpenAI-compatible API.",
+      "fit": "Q-162 / E/H/I/J, BO-04 and BO-05. Compare native Windows Magnitude with Ollama and direct llama.cpp for local assistant chat and document work. OpenSet and Edge0 provide adjacent CPU and streaming comparisons. Evaluate the exact upstream route, reusable licensed components, an independent Core adapter and deferral. Developer use is a local model test endpoint.",
+      "disposition": "Source reviewed, planned and untested. Apache 2.0 root. Exact engine, model, driver and package rights remain separate. Upstream performance claims do not measure the Abrams host.",
+      "next_gate": "Pin Windows x64 artifact, backend and model/quantization. Compare matched workloads against baseline engines. Measure responsiveness, peak memory, disk I/O and model quality. Verify endpoint binding, egress, update behavior, request cancellation, worker shutdown and stored artifacts. Keep route authorization with Core.",
+      "source_records": [
+        "inference.magnitude"
+      ],
+      "link_checked": "2026-12-03",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "910072b14f6a524e1e3a5acb7827af63a0fa1d62"
+      ],
+      "evidence_dates": [
+        "2026-12-03"
+      ],
+      "evidence_basis": "Pinned README, license, Windows and WSL documentation, CLI and container sources, backend design and executor storage-worker source.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-03",
+        "reviewed_revision": "910072b14f6a524e1e3a5acb7827af63a0fa1d62",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Representative engine, Windows and serving source. Runtime qualification pending.",
+        "findings": [
+          "The README describes tiered placement of sparse MoE experts and prefetch from SSD through RAM to VRAM. The executor source includes owner-scoped storage workers and the backend design separates submission from terminal completion. Actual throughput, I/O contention and teardown need measurement.",
+          "Windows installation documentation specifies x64, CPU and compatible CUDA or Vulkan hardware. The backend design distinguishes CPU, Metal and CUDA execution. Verify the exact Windows binary, driver, selected backend and supported model family before generalizing from other platforms.",
+          "The Windows CLI documentation describes updates during serving and a separate directory for models and settings. Treat installation, update, model provisioning and agent setup as separate effects. Verify version stability, paths and rollback.",
+          "Direct API use is the initial integration variant. Agent configuration, desktop UI and container serving each have separate binding, access, credential, storage and shutdown questions.",
+          "Match model, quantization, context and sampling for engine comparisons wherever possible. If weights differ, compare complete routes and score quality separately. Include cold and warm load, first token, decode, concurrent requests, VRAM/RAM peaks, SSD reads and writes, responsiveness and cancellation."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/LICENSE"
+          },
+          {
+            "path": "docs/installation/windows.mdx",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/docs/installation/windows.mdx"
+          },
+          {
+            "path": "docs/api/windows-wsl.mdx",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/docs/api/windows-wsl.mdx"
+          },
+          {
+            "path": "inference/docs/seismic/execution/backends.md",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/inference/docs/seismic/execution/backends.md"
+          },
+          {
+            "path": "inference/engine/executor/src/storage_thread.rs",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/inference/engine/executor/src/storage_thread.rs"
+          },
+          {
+            "path": "cli/src/server/serve-owner.ts",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/cli/src/server/serve-owner.ts"
+          },
+          {
+            "path": "packaging/docker/Dockerfile",
+            "url": "https://github.com/magnitudedev/magnitude/blob/910072b14f6a524e1e3a5acb7827af63a0fa1d62/packaging/docker/Dockerfile"
+          }
+        ],
+        "limitations": [
+          "No install, build, model download, agent configuration or benchmark.",
+          "Exact host eligibility, resource use and performance remain unverified."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -20683,6 +20762,14 @@
         "opensetlabs/openset-llm"
       ],
       "upstream_check_scope": "Q-161 CPU inference and deployment review"
+    },
+    {
+      "record_id": "inference.magnitude",
+      "coverage": "December 3 pinned source intake",
+      "related_repositories": [
+        "magnitudedev/magnitude"
+      ],
+      "upstream_check_scope": "Q-162 local tiered inference and serving review"
     }
   ],
   "source_review_followthrough": {
