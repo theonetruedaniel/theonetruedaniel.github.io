@@ -2,8 +2,8 @@
   "schema_version": 1,
   "updated": "2026-12-03",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 316,
-  "github_repository_count": 213,
+  "registered_record_count": 317,
+  "github_repository_count": 214,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18169,6 +18169,85 @@
           "Exact host eligibility, resource use and performance remain unverified."
         ]
       }
+    },
+    {
+      "repository": "openvinotoolkit/openvino",
+      "canonical_repository": "openvinotoolkit/openvino",
+      "id": "openvinotoolkit-openvino",
+      "name": "OpenVINO",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "requested_source_url": "https://github.com/openvinotoolkit/openvino",
+      "layer": "Models and inference",
+      "stage": "shortlisted",
+      "purpose": "Toolkit for converting, compiling and running local models on CPU and supported Intel graphics and NPU hardware.",
+      "fit": "Q-163 / E/H/I/J, BO-04 and BO-05. Compare native Windows CPU with the existing ONNX Runtime path where available, then qualify Intel GPU or NPU only on eligible hardware. Use a matched ONNX embedding or vision model for the first comparison. Test a separately pinned GenAI pipeline for chat against Ollama and llama.cpp when feasible. Developer use is a reproducible conversion and device benchmark.",
+      "disposition": "Source reviewed, planned and untested. Apache 2.0 root. Confirm exact package, driver, dependency and model terms. GenAI, Tokenizers and Model Server are separate companions.",
+      "next_gate": "Pin OpenVINO wheel or build, model export and precision, device, driver and Windows version. Compare output parity, cold compilation, warm latency, throughput and memory. Log the actual execution device and test fallback separately. Verify inference cancellation, worker shutdown, cache cleanup, telemetry configuration and egress with synthetic inputs.",
+      "source_records": [
+        "inference.openvino"
+      ],
+      "link_checked": "2026-12-03",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "742006cffb30fd54f846521b18ed2f0cc709a625"
+      ],
+      "evidence_dates": [
+        "2026-12-03"
+      ],
+      "evidence_basis": "Pinned repository docs, platform and device requirements, Python package metadata and C++ compile and request APIs.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-03",
+        "reviewed_revision": "742006cffb30fd54f846521b18ed2f0cc709a625",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Core toolkit and representative device APIs. Companion components are outside this review.",
+        "findings": [
+          "Core supports explicit device selection when compiling a model. Compare equivalent artifacts first and verify model conversion and numerical parity before attributing differences to hardware.",
+          "Upstream documents Windows and device-specific driver requirements. A supported OS alone does not qualify a particular Intel GPU or NPU. Start with CPU and record discrete eligibility for each accelerator.",
+          "OpenVINO AUTO can begin on CPU while a preferred device compiles and can fall back at runtime. Measure the actual device and separate explicit-device and AUTO cases. Abrams Core still decides which model, provider and route to authorize.",
+          "The Core API exposes asynchronous inference and cancellation. A cancel call alone does not establish full teardown. Measure outstanding request, worker and device cleanup and cache retention.",
+          "Core, GenAI, Tokenizers and Model Server have separate release and support boundaries. Adopt only a qualified combination and compare local setup, conversion, driver, disk, power and maintenance costs."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/LICENSE"
+          },
+          {
+            "path": "pyproject.toml",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/pyproject.toml"
+          },
+          {
+            "path": "src/inference/src/cpp/core.cpp",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/src/inference/src/cpp/core.cpp"
+          },
+          {
+            "path": "src/inference/src/cpp/infer_request.cpp",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/src/inference/src/cpp/infer_request.cpp"
+          },
+          {
+            "path": "docs/articles_en/about-openvino/release-notes-openvino/system-requirements.rst",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/docs/articles_en/about-openvino/release-notes-openvino/system-requirements.rst"
+          },
+          {
+            "path": "docs/articles_en/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.rst",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/docs/articles_en/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.rst"
+          },
+          {
+            "path": "docs/articles_en/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.rst",
+            "url": "https://github.com/openvinotoolkit/openvino/blob/742006cffb30fd54f846521b18ed2f0cc709a625/docs/articles_en/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.rst"
+          }
+        ],
+        "limitations": [
+          "No downloads of executable packages or model weights, installation, inference or benchmark.",
+          "Device availability, end-to-end performance and teardown remain unverified."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -20770,6 +20849,14 @@
         "magnitudedev/magnitude"
       ],
       "upstream_check_scope": "Q-162 local tiered inference and serving review"
+    },
+    {
+      "record_id": "inference.openvino",
+      "coverage": "December 3 pinned source intake",
+      "related_repositories": [
+        "openvinotoolkit/openvino"
+      ],
+      "upstream_check_scope": "Q-163 core runtime and device review"
     }
   ],
   "source_review_followthrough": {
