@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 317,
-  "github_repository_count": 214,
+  "registered_record_count": 318,
+  "github_repository_count": 215,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18248,6 +18248,81 @@
           "Device availability, end-to-end performance and teardown remain unverified."
         ]
       }
+    },
+    {
+      "repository": "agentverse-os/AgentVerse-OS",
+      "canonical_repository": "agentverse-os/AgentVerse-OS",
+      "id": "agentverse-os-agentverse-os",
+      "name": "AgentVerse OS",
+      "url": "https://github.com/agentverse-os/AgentVerse-OS",
+      "requested_source_url": "https://github.com/agentverse-os/AgentVerse-OS",
+      "layer": "Agent runtimes",
+      "stage": "shortlisted",
+      "purpose": "Single-user Ubuntu workspace platform with a browser desktop, per-project Incus containers and views for coding-agent sessions.",
+      "fit": "Q-164 / H/I/J. Evaluate a remote research and coding workspace alongside Substrate and Agent Desktop. Compare project isolation, reconnect and approvals, resource limits and Stop against an Abrams-owned worker baseline. Evaluate a narrow UI or lifecycle reuse option before considering the full host stack. Abrams Core retains permission, model-route and effect ownership.",
+      "disposition": "Source reviewed, planned and untested. Apache 2.0 root. Upstream reports alpha single-user operation on one test server. Windows is a browser client candidate. Linux hosting, platform support and recovery require independent qualification.",
+      "next_gate": "Pin bootstrap and all host, image and agent dependencies. Use an approved disposable Ubuntu host and synthetic projects. Verify cross-project data boundaries, least privilege, egress, reconnect and pending work, all-worker Stop, backup and restore, uninstall and storage cleanup. Compare CPU, RAM, disk, cost and maintenance against a smaller workspace adapter.",
+      "source_records": [
+        "infra.agentverse-os"
+      ],
+      "link_checked": "2026-12-05",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "9cf7afae6797ba0024f9730846f993fae5367f8b"
+      ],
+      "evidence_dates": [
+        "2026-12-05"
+      ],
+      "evidence_basis": "Pinned README, license, host bootstrap, Rust package metadata and project gate sources.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-05",
+        "reviewed_revision": "9cf7afae6797ba0024f9730846f993fae5367f8b",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Workspace, host and gate source. Synthetic evaluation only at intake.",
+        "findings": [
+          "Upstream documents an Ubuntu 22.04+ host, at least 8 GB RAM and a preference for separate ZFS storage. Host bootstrap source installs Docker and Incus and changes service configuration. Assess on a dedicated disposable host before considering regular use.",
+          "The desktop and agent views may inform Abrams project supervision and remote handoff. Incus workspaces with nested Docker and project gates need independent boundary and resource tests. Tailscale perimeter access does not establish per-user authorization.",
+          "Upstream describes an alpha tested on one server, with no second-user authorization, partial backups and no whole-system restore. Test single-user recovery, destructive host changes, version rollback and complete retirement separately.",
+          "The source includes a model gate and account credential integration. Initial scope uses synthetic sessions and no real provider credentials, subscription switching or app-store deployment. A device access perimeter is separate from model permissions and outbound traffic.",
+          "Apache 2.0 covers this repository. Third-party images, agents, hosted networking and provider use have separate terms. Establish exact resource, storage, maintenance and exit costs before reuse."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/LICENSE"
+          },
+          {
+            "path": "bootstrap/install.sh",
+            "url": "https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/bootstrap/install.sh"
+          },
+          {
+            "path": "bootstrap/host/install-host.sh",
+            "url": "https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/bootstrap/host/install-host.sh"
+          },
+          {
+            "path": "cloudd/Cargo.toml",
+            "url": "https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/cloudd/Cargo.toml"
+          },
+          {
+            "path": "cloudd/src/gate.rs",
+            "url": "https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/cloudd/src/gate.rs"
+          },
+          {
+            "path": "cloudd/src/gateauth.rs",
+            "url": "https://github.com/agentverse-os/AgentVerse-OS/blob/9cf7afae6797ba0024f9730846f993fae5367f8b/cloudd/src/gateauth.rs"
+          }
+        ],
+        "limitations": [
+          "No code execution, host install, accounts, provider calls, real data or benchmark.",
+          "Isolation, recovery, costs and host lifecycle remain untested."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -20857,6 +20932,14 @@
         "openvinotoolkit/openvino"
       ],
       "upstream_check_scope": "Q-163 core runtime and device review"
+    },
+    {
+      "record_id": "infra.agentverse-os",
+      "coverage": "December 5 pinned source intake",
+      "related_repositories": [
+        "agentverse-os/AgentVerse-OS"
+      ],
+      "upstream_check_scope": "Q-164 remote workspace and host review"
     }
   ],
   "source_review_followthrough": {
