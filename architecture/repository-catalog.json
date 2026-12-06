@@ -2,8 +2,8 @@
   "schema_version": 1,
   "updated": "2026-12-05",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 318,
-  "github_repository_count": 215,
+  "registered_record_count": 319,
+  "github_repository_count": 216,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18323,6 +18323,85 @@
           "Isolation, recovery, costs and host lifecycle remain untested."
         ]
       }
+    },
+    {
+      "repository": "openai/mcpfs",
+      "canonical_repository": "openai/mcpfs",
+      "id": "openai-mcpfs",
+      "name": "MCPFS",
+      "url": "https://github.com/openai/mcpfs",
+      "requested_source_url": "https://github.com/openai/mcpfs",
+      "layer": "Tools and browsing",
+      "stage": "shortlisted",
+      "purpose": "Filesystem adapter for discovering MCP tools, resources and skills using Linux FUSE or virtio-fs for a Linux guest.",
+      "fit": "Q-165 / H/I/J. Compare MCPFS with direct MCP and an Abrams-owned search adapter. Evaluate whether on-demand discovery reduces context and improves tool selection for authorized research and developer workers. Keep model selection, credentials and action grants with Abrams Core.",
+      "disposition": "Source reviewed, planned and untested. Apache 2.0 root. Linux FUSE and Linux guest variants require distinct host qualification. Windows and WSL2 compatibility are unverified.",
+      "next_gate": "Start with a synthetic local MCP service. Compare task success, discovery tokens, startup and invocation latency, cache freshness, errors and cleanup. Verify a policy-filtered tool surface, denied effects, per-worker identity, data scope, deadlines, cancellation and ambiguous-outcome handling. Qualify virtio-fs and remote transports independently.",
+      "source_records": [
+        "infra.mcpfs"
+      ],
+      "link_checked": "2026-12-05",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "48b359f59fb58b7d679594d42dadaa205fd2e62c"
+      ],
+      "evidence_dates": [
+        "2026-12-05"
+      ],
+      "evidence_basis": "Pinned README, license, Rust manifest, FUSE and virtio-fs adapters, and representative session, cache and tool source.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-05",
+        "reviewed_revision": "48b359f59fb58b7d679594d42dadaa205fd2e62c",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Filesystem presentation and lifecycle paths, with synthetic source-only planning.",
+        "findings": [
+          "Linux FUSE and vhost-user virtio-fs share a virtual filesystem that projects MCP catalogs. FUSE requires the device and mount helper. Virtio-fs requires a separate Linux guest and host backend. Keep a direct MCP control.",
+          "Mounted tool execution can make remote changes even though the filesystem is read-only. Qualify the scope of credentials and tool grants independently from mount permissions. Treat discovered instructions as untrusted.",
+          "Resources and skills can be cached with per-server limits, expiry and invalidation. Open handles can retain earlier snapshots. Names and schemas are collected at mount time. Test freshness and teardown with stale, revoked and conflicting fixture data.",
+          "Virtio-fs can run out of result buffer after a tool has run. A transport or output error leaves the action outcome uncertain. Test effect receipts, duplicate prevention and cancellation with a synthetic state change.",
+          "Apache 2.0 applies to the repository. Server tools, skills, content and hosted MCP terms are separate. Linux support does not establish Windows compatibility or any savings on this host."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/LICENSE"
+          },
+          {
+            "path": "Cargo.toml",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/Cargo.toml"
+          },
+          {
+            "path": "fusefs/src/fs.rs",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/fusefs/src/fs.rs"
+          },
+          {
+            "path": "virtiofs/src/fs.rs",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/virtiofs/src/fs.rs"
+          },
+          {
+            "path": "vfs/src/session.rs",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/vfs/src/session.rs"
+          },
+          {
+            "path": "vfs/src/cache.rs",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/vfs/src/cache.rs"
+          },
+          {
+            "path": "vfs/src/tool.rs",
+            "url": "https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/vfs/src/tool.rs"
+          }
+        ],
+        "limitations": [
+          "No build, mount, tool invocation, credentials, hosted service or benchmark.",
+          "Host eligibility, policy enforcement and performance remain unverified."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -20940,6 +21019,14 @@
         "agentverse-os/AgentVerse-OS"
       ],
       "upstream_check_scope": "Q-164 remote workspace and host review"
+    },
+    {
+      "record_id": "infra.mcpfs",
+      "coverage": "December 5 pinned source intake",
+      "related_repositories": [
+        "openai/mcpfs"
+      ],
+      "upstream_check_scope": "Q-165 filesystem MCP adapter review"
     }
   ],
   "source_review_followthrough": {
