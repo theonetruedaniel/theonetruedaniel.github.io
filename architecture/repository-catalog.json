@@ -2,8 +2,8 @@
   "schema_version": 1,
   "updated": "2026-12-07",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 321,
-  "github_repository_count": 218,
+  "registered_record_count": 323,
+  "github_repository_count": 220,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18537,6 +18537,136 @@
           "Actual source coverage, Windows support, data handling and quality remain untested."
         ]
       }
+    },
+    {
+      "repository": "backnotprop/plannotator",
+      "canonical_repository": "backnotprop/plannotator",
+      "id": "backnotprop-plannotator",
+      "name": "Plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "requested_source_url": "https://github.com/backnotprop/plannotator",
+      "layer": "Skills and development",
+      "stage": "shortlisted",
+      "purpose": "Browser-based review of plans and code with inline annotations, revision feedback and approval.",
+      "fit": "Q-168 / H/J. Compare with Markdown diffs and the existing manual review workflow. Measure time to decision, stale-plan rejection and whether each comment maps to the intended revision. Product fit is inspiration for review of an assistant plan before an action.",
+      "disposition": "Source reviewed, planned and untested. MIT or Apache 2.0. Codex integration reads a rollout transcript via an experimental Stop hook. The Windows installer documents manual hook setup. Native Windows hook support is unverified.",
+      "next_gate": "Begin with a synthetic plan and standalone review. Test annotation round trips, plan identity, expiry, feedback retries, browser binding and cleanup. Qualify Codex hooks separately. Confirm any share, sync or export destination before use.",
+      "source_records": [
+        "dev.plannotator"
+      ],
+      "link_checked": "2026-12-07",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "a68db26a45bbb6015a2003ea200141553beb099d"
+      ],
+      "evidence_dates": [
+        "2026-12-07"
+      ],
+      "evidence_basis": "Pinned documentation, licensing and representative integration source or skill instructions.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-07",
+        "reviewed_revision": "a68db26a45bbb6015a2003ea200141553beb099d",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Source and integration behavior review.",
+        "findings": [
+          "The Codex integration opens review after a plan is rendered and can return feedback to request another revision. Review approval is a UI decision. Abrams Core still owns permission to act.",
+          "The hook can access transcript content. Local review, sharing and per-agent configuration have different data paths. Use synthetic plans and inspect revision, retention and cleanup behavior."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/README.md"
+          },
+          {
+            "path": "LICENSE-MIT",
+            "url": "https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/LICENSE-MIT"
+          },
+          {
+            "path": "LICENSE-APACHE",
+            "url": "https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/LICENSE-APACHE"
+          },
+          {
+            "path": "package.json",
+            "url": "https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/package.json"
+          },
+          {
+            "path": "apps/codex/README.md",
+            "url": "https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/apps/codex/README.md"
+          },
+          {
+            "path": "packages/ui/utils/sharing.ts",
+            "url": "https://github.com/backnotprop/plannotator/blob/a68db26a45bbb6015a2003ea200141553beb099d/packages/ui/utils/sharing.ts"
+          }
+        ],
+        "limitations": [
+          "No install, hooks, credentials, hosted calls, uploads or benchmarks."
+        ]
+      }
+    },
+    {
+      "repository": "google-labs-code/stitch-skills",
+      "canonical_repository": "google-labs-code/stitch-skills",
+      "id": "google-labs-code-stitch-skills",
+      "name": "Stitch Skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "requested_source_url": "https://github.com/google-labs-code/stitch-skills",
+      "layer": "Skills and development",
+      "stage": "shortlisted",
+      "purpose": "Agent skills for using Google Stitch MCP to generate screens, capture design rules and build React components.",
+      "fit": "Q-169 / H/J. Compare a synthetic Abrams screen from an identical brief against the existing design-to-code workflow. Score design fidelity, reuse, accessibility, responsiveness and rework. Evaluate the skill pack and the hosted service separately.",
+      "disposition": "Source reviewed, planned and untested. Apache 2.0 skill repository. The hosted Stitch MCP endpoint requires separate authentication and service terms. V1 and V2 tool paths differ.",
+      "next_gate": "Start with a fictional design brief and public assets. Pin the skill and endpoint version. Verify data recipients, project write scope, export and deletion, generated code rights, accessibility, quotas and total cost before relying on the workflow.",
+      "source_records": [
+        "dev.stitch-skills"
+      ],
+      "link_checked": "2026-12-07",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a"
+      ],
+      "evidence_dates": [
+        "2026-12-07"
+      ],
+      "evidence_basis": "Pinned documentation, licensing and representative integration source or skill instructions.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-07",
+        "reviewed_revision": "7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Source and integration behavior review.",
+        "findings": [
+          "The pinned skills describe remote screen generation and importing project artifacts into a React workflow. DESIGN.md carries design guidance, while generated code needs normal engineering review.",
+          "A cloud call can send prompts and design context or alter a Stitch project. Verify the exact host and MCP version, permissions, data retention and artifact export with an approved fixture."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/LICENSE"
+          },
+          {
+            "path": "plugins/stitch-design/skills/generate-design/SKILL.md",
+            "url": "https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/plugins/stitch-design/skills/generate-design/SKILL.md"
+          },
+          {
+            "path": "plugins/stitch-utilities/skills/design-md/SKILL.md",
+            "url": "https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/plugins/stitch-utilities/skills/design-md/SKILL.md"
+          },
+          {
+            "path": "plugins/stitch-build/skills/react-components/SKILL.md",
+            "url": "https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/plugins/stitch-build/skills/react-components/SKILL.md"
+          }
+        ],
+        "limitations": [
+          "No install, hooks, credentials, hosted calls, uploads or benchmarks."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21178,6 +21308,22 @@
         "mvanhorn/last30days-skill"
       ],
       "upstream_check_scope": "Q-167 research adapters, reranking and persistence"
+    },
+    {
+      "record_id": "dev.plannotator",
+      "coverage": "December 7 pinned source intake",
+      "related_repositories": [
+        "backnotprop/plannotator"
+      ],
+      "upstream_check_scope": "Q-168 developer workflow source review"
+    },
+    {
+      "record_id": "dev.stitch-skills",
+      "coverage": "December 7 pinned source intake",
+      "related_repositories": [
+        "google-labs-code/stitch-skills"
+      ],
+      "upstream_check_scope": "Q-169 developer workflow source review"
     }
   ],
   "source_review_followthrough": {
