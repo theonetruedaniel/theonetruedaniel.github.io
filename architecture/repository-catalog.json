@@ -2,8 +2,8 @@
   "schema_version": 1,
   "updated": "2026-12-07",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 323,
-  "github_repository_count": 220,
+  "registered_record_count": 324,
+  "github_repository_count": 221,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18667,6 +18667,75 @@
           "No install, hooks, credentials, hosted calls, uploads or benchmarks."
         ]
       }
+    },
+    {
+      "repository": "coco-research/coco",
+      "canonical_repository": "coco-research/coco",
+      "id": "coco-research-coco",
+      "name": "CoCo",
+      "url": "https://github.com/coco-research/coco",
+      "requested_source_url": "https://github.com/coco-research/coco",
+      "layer": "Skills and development",
+      "stage": "shortlisted",
+      "purpose": "Open-core collection of advisory personas, skills, commands and agent adapters for development and project work.",
+      "fit": "Q-170 / H/J. Compare a small selection of advisory prompts with the same model and a neutral review prompt on architecture and general assistant planning. Measure unique verified findings, false positives, duplication and token cost. Keep Core in charge of permissions and model routes.",
+      "disposition": "Source reviewed, planned and untested. Apache 2.0 core, proprietary Super Intelligence subtree and separate vendored terms. The Bash Codex adapter generates a project AGENTS.md. Native Windows compatibility is unverified.",
+      "next_gate": "Review exact selected prompt files and their rights. Start with supplied text, synthetic inputs and a fixed model. Compare quality and cost with the baseline. Check instruction precedence, retention and egress before evaluating host adapters. Qualify installer writes, rollback and update behavior separately.",
+      "source_records": [
+        "dev.coco"
+      ],
+      "link_checked": "2026-12-07",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "0ab82c3bc9241f71e718707fbe948246d5fec9f3"
+      ],
+      "evidence_dates": [
+        "2026-12-07"
+      ],
+      "evidence_basis": "Pinned README, notices, license, plugin manifest and Codex adapter documentation and manifest.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-07",
+        "reviewed_revision": "0ab82c3bc9241f71e718707fbe948246d5fec9f3",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Advisory workflow, host adapter and provenance review.",
+        "findings": [
+          "Personas can give a review structure. Their names do not confer independent human expertise or validate findings. Blind-grade each output against the same task and model.",
+          "The Codex adapter documents compiling commands, agents and rules into AGENTS.md. Compare context size, precedence and rollback before any project configuration change.",
+          "The NOTICE distinguishes Apache 2.0 core, proprietary components and specific third-party assets. Evaluate approved components individually and verify separate rights.",
+          "Upstream describes a local workflow with an optional GitHub version check. The host agent still owns provider calls. Verify network destinations and local writes before any execution."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/README.md"
+          },
+          {
+            "path": "NOTICE",
+            "url": "https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/NOTICE"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/LICENSE"
+          },
+          {
+            "path": ".claude-plugin.json",
+            "url": "https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/.claude-plugin.json"
+          },
+          {
+            "path": "adapters/codex/README.md",
+            "url": "https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/adapters/codex/README.md"
+          },
+          {
+            "path": "adapters/codex/manifest.json",
+            "url": "https://github.com/coco-research/coco/blob/0ab82c3bc9241f71e718707fbe948246d5fec9f3/adapters/codex/manifest.json"
+          }
+        ],
+        "limitations": [
+          "No installer, skill activation, model calls or benchmarks. Non-advisory packs are outside this evaluation."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21324,6 +21393,14 @@
         "google-labs-code/stitch-skills"
       ],
       "upstream_check_scope": "Q-169 developer workflow source review"
+    },
+    {
+      "record_id": "dev.coco",
+      "coverage": "December 7 pinned source intake",
+      "related_repositories": [
+        "coco-research/coco"
+      ],
+      "upstream_check_scope": "Q-170 advisory workflow and host adapter"
     }
   ],
   "source_review_followthrough": {
