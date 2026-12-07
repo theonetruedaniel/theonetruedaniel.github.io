@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 319,
-  "github_repository_count": 216,
+  "registered_record_count": 320,
+  "github_repository_count": 217,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18402,6 +18402,66 @@
           "Host eligibility, policy enforcement and performance remain unverified."
         ]
       }
+    },
+    {
+      "repository": "Oathbreaker-AI/oathburn",
+      "canonical_repository": "Oathbreaker-AI/oathburn",
+      "id": "oathbreaker-ai-oathburn",
+      "name": "Oathburn",
+      "url": "https://github.com/Oathbreaker-AI/oathburn",
+      "requested_source_url": "https://github.com/Oathbreaker-AI/oathburn",
+      "layer": "Models and inference",
+      "stage": "collected",
+      "purpose": "Model modification tool and maintained fork of Heretic. Its documented default removes refusals from language models.",
+      "fit": "Q-166 / H/J. Collected reference for recording model provenance and behavioral trade-offs. For Abrams evaluation, measure false refusals, verbosity and calibration using unchanged baseline models and benign assistant tasks. This project is a model modification utility.",
+      "disposition": "Collected reference. Execution deferred. Pinned package metadata declares AGPL-3.0-or-later and version 2.2.0rc2. Model artifact rights are separate.",
+      "next_gate": "Use unchanged, provenance-verified baselines in the existing task-quality evaluation. Score false refusals and preference adherence alongside accuracy and policy compliance. Record setup and evaluation costs separately.",
+      "source_records": [
+        "research.oathburn"
+      ],
+      "link_checked": "2026-12-07",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "b245505a302ba636b92cda2959f88cdd60a3cc4d"
+      ],
+      "evidence_dates": [
+        "2026-12-07"
+      ],
+      "evidence_basis": "Pinned README, fork NOTICE, license and package metadata.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-07",
+        "reviewed_revision": "b245505a302ba636b92cda2959f88cdd60a3cc4d",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Repository purpose, identity and package provenance.",
+        "findings": [
+          "The NOTICE identifies Heretic as the upstream and records the fork point. Package metadata at the inspected revision is a release candidate. Treat the source pin and any distributed artifact as separate identities.",
+          "The default workflow modifies model behavior. Performance claims for modified weights do not establish behavior on Abrams tasks or suitability for an agent runtime.",
+          "The package requires Python 3.10 or newer. Actual Windows, accelerator, memory, storage and power requirements were not measured. This entry records the source as a reference only."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/README.md"
+          },
+          {
+            "path": "NOTICE",
+            "url": "https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/NOTICE"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/LICENSE"
+          },
+          {
+            "path": "pyproject.toml",
+            "url": "https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/pyproject.toml"
+          }
+        ],
+        "limitations": [
+          "Documentation and metadata review only. No install, execution, weights, upload or benchmark."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21027,6 +21087,14 @@
         "openai/mcpfs"
       ],
       "upstream_check_scope": "Q-165 filesystem MCP adapter review"
+    },
+    {
+      "record_id": "research.oathburn",
+      "coverage": "December 7 pinned reference intake",
+      "related_repositories": [
+        "Oathbreaker-AI/oathburn"
+      ],
+      "upstream_check_scope": "Q-166 purpose and provenance only"
     }
   ],
   "source_review_followthrough": {
