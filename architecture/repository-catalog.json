@@ -2,8 +2,8 @@
   "schema_version": 1,
   "updated": "2026-12-07",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 320,
-  "github_repository_count": 217,
+  "registered_record_count": 321,
+  "github_repository_count": 218,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18462,6 +18462,81 @@
           "Documentation and metadata review only. No install, execution, weights, upload or benchmark."
         ]
       }
+    },
+    {
+      "repository": "mvanhorn/last30days-skill",
+      "canonical_repository": "mvanhorn/last30days-skill",
+      "id": "mvanhorn-last30days-skill",
+      "name": "Last30Days",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "requested_source_url": "https://github.com/mvanhorn/last30days-skill",
+      "layer": "Memory and research",
+      "stage": "shortlisted",
+      "purpose": "Time-bounded research skill and CLI that gathers and ranks recent public discussion across multiple sources.",
+      "fit": "Q-167 / H/I/J. Compare against HyperResearch and direct public-source search for recent announcements, community feedback and project research. Measure incremental source coverage and verified evidence. Treat popularity as a discovery signal. Abrams Core owns provider selection, credentials, retention and budgets.",
+      "disposition": "Source reviewed, planned and untested. MIT root and Python 3.12+ in source metadata. Exact Windows integration, external source access and costs remain unverified.",
+      "next_gate": "Compare local scoring on public synthetic topics using approved sources. Record date-window accuracy, unique validated links, source diversity, primary-source corroboration, ranking precision, latency and total cost. Confirm approved recipients, disabled browser session access, bounded fan-out, cancellation and report or database cleanup before broader testing.",
+      "source_records": [
+        "research.last30days"
+      ],
+      "link_checked": "2026-12-07",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "7b4eb89f74979945734c6c8601ef25f78e5ce476"
+      ],
+      "evidence_dates": [
+        "2026-12-07"
+      ],
+      "evidence_basis": "Pinned README, skill, configuration, license, package metadata and rerank/storage source.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-07",
+        "reviewed_revision": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Representative research, reranking and persistence source.",
+        "findings": [
+          "Source coverage depends on enabled adapters, installed dependencies, credentials and service limits. A 30-day request does not guarantee that each source covers the full window. Score dated evidence per source and report gaps.",
+          "The optional provider reranking path sends the topic and candidate snippets to a configured reasoning provider. Documented automatic selection can use inherited credentials. Compare local scoring first and explicitly approve any remote recipient and cost.",
+          "Configuration describes browser session access and optional transcript harvesting as distinct paths. Keep those outside the first comparison. Review the exact Windows host paths, dependency behavior and report/cache settings before qualification.",
+          "Optional SQLite persistence and report files have separate lifecycles. Verify storage suppression, retention and disposal with synthetic data. Search egress and reranking egress are different boundaries.",
+          "Popularity and engagement can inform what to investigate. Validate dates, citations, original claims and duplicate stories independently before relying on a synthesis."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/LICENSE"
+          },
+          {
+            "path": "CONFIGURATION.md",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/CONFIGURATION.md"
+          },
+          {
+            "path": "pyproject.toml",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/pyproject.toml"
+          },
+          {
+            "path": "skills/last30days/SKILL.md",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/skills/last30days/SKILL.md"
+          },
+          {
+            "path": "skills/last30days/scripts/lib/rerank.py",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/skills/last30days/scripts/lib/rerank.py"
+          },
+          {
+            "path": "skills/last30days/scripts/store.py",
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/skills/last30days/scripts/store.py"
+          }
+        ],
+        "limitations": [
+          "No install, queries, browser data, credentials, providers, costs or benchmarks.",
+          "Actual source coverage, Windows support, data handling and quality remain untested."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21095,6 +21170,14 @@
         "Oathbreaker-AI/oathburn"
       ],
       "upstream_check_scope": "Q-166 purpose and provenance only"
+    },
+    {
+      "record_id": "research.last30days",
+      "coverage": "December 7 pinned source intake",
+      "related_repositories": [
+        "mvanhorn/last30days-skill"
+      ],
+      "upstream_check_scope": "Q-167 research adapters, reranking and persistence"
     }
   ],
   "source_review_followthrough": {
