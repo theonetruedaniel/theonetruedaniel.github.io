@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 324,
-  "github_repository_count": 221,
+  "registered_record_count": 326,
+  "github_repository_count": 223,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -11943,31 +11943,33 @@
       "name": "Orca",
       "layer": "Skills and development",
       "stage": "shortlisted",
-      "purpose": "Desktop coding-agent supervision with terminals, Git worktrees and a mobile companion.",
-      "fit": "H / Q-34: compare development supervision with a plain dashboard, terminals and Q-23 Agent Office.",
-      "disposition": "README and repository metadata researched; planned and untested. Worktrees separate files but do not enforce security isolation; Core retains execution grants, Stop and aggregate budgets.",
-      "next_gate": "Compare selected supervision/worktree/revocation components to Core queue and simple dashboard; qualify exact agent CLI/session identity, SSH/remote egress, terminal effects, actual descendant Stop, telemetry choice and Windows lifecycle/resource costs.",
+      "purpose": "Desktop supervision of coding agents with worktrees, diff review, remote sessions and optional bot connectors.",
+      "fit": "Q-34 / H/I. Compare local development supervision against terminals and the Abrams dashboard. Use synthetic events for any later connector comparison. Core owns approvals, credentials and effects.",
+      "disposition": "Source reviewed, planned and untested. MIT source. Current README documents Windows downloads and Slack, Linear and GitHub entry points. Release and connector behavior are untested.",
+      "next_gate": "Check local supervision first. Verify descendant Stop, worktree recovery, Windows resource use and telemetry. Separately test connector identity, duplicate events, one-shot grants, outbound recipients and budget.",
       "id": "stablyai-orca",
       "url": "https://github.com/stablyai/orca",
       "canonical_repository": "stablyai/orca",
-      "link_checked": "2026-11-09",
+      "link_checked": "2026-12-08",
       "link_state": "verified",
       "source_records": [
         "workflow.orca"
       ],
       "evidence_dates": [
         "2026-10-09",
-        "2026-11-09"
+        "2026-11-09",
+        "2026-12-08"
       ],
-      "evidence_basis": "November9 pinned source screen: README.md:20-20, README.md:262-265, README.md:300-323, src/main/agent-hooks/server/server-authority-fences.ts:10-72. No installation, candidate execution, provider calls, benchmark, runtime admission or adoption. Prior measured evidence remains historical and unchanged.",
+      "evidence_basis": "Pinned repository documentation, license and representative source or skill metadata.",
       "adopted_integration": false,
       "recorded_revisions": [
         "280ef3c6f3e100c3d54503832342c4d51fe84385",
-        "f10be535ca2a0641afe05821356d01144308884f"
+        "f10be535ca2a0641afe05821356d01144308884f",
+        "99b483726ba90f0c9d1d662cee64f23f5c27ba46"
       ],
       "currentness": {
-        "checked_at": "2026-11-09T09:49:11.755517+00:00",
-        "observed_head": "f10be535ca2a0641afe05821356d01144308884f",
+        "checked_at": "2026-12-08",
+        "observed_head": "99b483726ba90f0c9d1d662cee64f23f5c27ba46",
         "default_branch": "main",
         "state": "changed",
         "review_required": false,
@@ -11980,46 +11982,85 @@
         "repository_id": "1183888342",
         "archived": false,
         "default_branch": "main",
-        "checked_date": "2026-11-09"
+        "checked_date": "2026-12-08"
       },
       "historical_evidence_basis": "Pinned README and public repository metadata screened; no execution, benchmark replication or full audit.",
       "historical_recorded_revisions": [
         "280ef3c6f3e100c3d54503832342c4d51fe84385"
       ],
       "source_review": {
-        "review_date": "2026-11-09",
-        "reviewed_revision": "f10be535ca2a0641afe05821356d01144308884f",
-        "review_state": "source-screened-not-tested",
+        "review_date": "2026-12-08",
+        "reviewed_revision": "99b483726ba90f0c9d1d662cee64f23f5c27ba46",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only source review.",
         "findings": [
-          "Orca is now an MIT multi-agent worktree/chat/terminal workspace with desktop platforms and cloud/mobile surfaces, distinct from evaluator Orca or another model.",
-          "Representative hook authority retirement resolves aliases, records fences, revokes hydrated authority and clears transcript/status/cache state; this is relevant stale-session design material, not proof processes stopped.",
-          "README discloses anonymous telemetry and opt-out; signed Windows distribution claim remains separate from this source screen."
+          "Worktree separation and authority retirement do not establish containment or process termination.",
+          "The bot CLI and README motivate a fixture-based connector comparison with no real messages, tickets or pull requests."
         ],
-        "limitations": [
-          "Representative paths only; uninspected code/dependencies remain unqualified.",
-          "Windows compatibility, resource consumption, complete egress, cancellation/Stop and total costs require bounded runtime qualification unless explicitly established by separate existing evidence."
-        ],
-        "scope": "Human-reviewed pinned public README, rights signals and representative implementation/configuration; targeted source screen, not exhaustive security review.",
         "evidence": [
           {
-            "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L20",
-            "lines": "20-20"
+            "path": "README.md",
+            "url": "https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/README.md"
           },
           {
-            "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L262",
-            "lines": "262-265"
+            "path": "LICENSE",
+            "url": "https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/LICENSE"
           },
           {
-            "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L300",
-            "lines": "300-323"
+            "path": "package.json",
+            "url": "https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/package.json"
           },
           {
-            "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/src/main/agent-hooks/server/server-authority-fences.ts#L10",
-            "lines": "10-72"
+            "path": "src/main/agent-hooks/server/server-authority-fences.ts",
+            "url": "https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/src/main/agent-hooks/server/server-authority-fences.ts"
+          },
+          {
+            "path": "src/cli/automations/automation-bot-create.ts",
+            "url": "https://github.com/stablyai/orca/blob/99b483726ba90f0c9d1d662cee64f23f5c27ba46/src/cli/automations/automation-bot-create.ts"
           }
         ],
-        "execution_authority": "none"
-      }
+        "limitations": [
+          "No installation, execution, credentials or benchmark."
+        ]
+      },
+      "requested_source_url": "https://github.com/stablyai/orca",
+      "prior_source_reviews": [
+        {
+          "review_date": "2026-11-09",
+          "reviewed_revision": "f10be535ca2a0641afe05821356d01144308884f",
+          "review_state": "source-screened-not-tested",
+          "findings": [
+            "Orca is now an MIT multi-agent worktree/chat/terminal workspace with desktop platforms and cloud/mobile surfaces, distinct from evaluator Orca or another model.",
+            "Representative hook authority retirement resolves aliases, records fences, revokes hydrated authority and clears transcript/status/cache state; this is relevant stale-session design material, not proof processes stopped.",
+            "README discloses anonymous telemetry and opt-out; signed Windows distribution claim remains separate from this source screen."
+          ],
+          "limitations": [
+            "Representative paths only; uninspected code/dependencies remain unqualified.",
+            "Windows compatibility, resource consumption, complete egress, cancellation/Stop and total costs require bounded runtime qualification unless explicitly established by separate existing evidence."
+          ],
+          "scope": "Human-reviewed pinned public README, rights signals and representative implementation/configuration; targeted source screen, not exhaustive security review.",
+          "evidence": [
+            {
+              "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L20",
+              "lines": "20-20"
+            },
+            {
+              "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L262",
+              "lines": "262-265"
+            },
+            {
+              "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/README.md#L300",
+              "lines": "300-323"
+            },
+            {
+              "url": "https://github.com/stablyai/orca/blob/f10be535ca2a0641afe05821356d01144308884f/src/main/agent-hooks/server/server-authority-fences.ts#L10",
+              "lines": "10-72"
+            }
+          ],
+          "execution_authority": "none"
+        }
+      ]
     },
     {
       "repository": "promptfoo/promptfoo",
@@ -18736,6 +18777,116 @@
           "No installer, skill activation, model calls or benchmarks. Non-advisory packs are outside this evaluation."
         ]
       }
+    },
+    {
+      "repository": "RinDig/icm-architect",
+      "canonical_repository": "RinDig/icm-architect",
+      "id": "rindig-icm-architect",
+      "name": "ICM Architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "requested_source_url": "https://github.com/RinDig/icm-architect",
+      "layer": "Skills and development",
+      "stage": "shortlisted",
+      "purpose": "Skill for organizing workflows and knowledge into folder-based agent workspaces with entry instructions and context maps.",
+      "fit": "Q-171 / H/J. Compare a small synthetic research workspace with the existing Abrams Markdown and Obsidian structure. Measure cold-start task accuracy, context read and maintenance effort.",
+      "disposition": "Source reviewed, planned and untested. MIT source. The skill describes migration and validation, including case-folded path checks. Host behavior remains untested.",
+      "next_gate": "Start with a disposable copy. Verify links, file hashes, case collisions, instruction precedence and rollback. Keep a no-migration baseline.",
+      "source_records": [
+        "dev.icm-architect"
+      ],
+      "link_checked": "2026-12-08",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "8bc2f5610d3843b3ffa31a142effe6b6337fef3c"
+      ],
+      "evidence_dates": [
+        "2026-12-08"
+      ],
+      "evidence_basis": "Pinned repository documentation, license and representative source or skill metadata.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-08",
+        "reviewed_revision": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only source review.",
+        "findings": [
+          "The skill describes sequence, shelf and catalog patterns plus a cold-start walk test.",
+          "Existing workspace migration includes copy, verification and removal. Validate those steps on fixture files without moving the live vault or repository."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/LICENSE"
+          },
+          {
+            "path": "SKILL.md",
+            "url": "https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/SKILL.md"
+          }
+        ],
+        "limitations": [
+          "No installation, execution, credentials or benchmark."
+        ]
+      }
+    },
+    {
+      "repository": "Niko1221/Strata",
+      "canonical_repository": "Niko1221/Strata",
+      "id": "niko1221-strata",
+      "name": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "requested_source_url": "https://github.com/Niko1221/Strata",
+      "layer": "Models and inference",
+      "stage": "shortlisted",
+      "purpose": "Local model desktop app and inference service with hardware-sized model packs and compatible API interfaces.",
+      "fit": "Q-172 / H/J. Compare on the Abrams Windows host against Ollama, llama.cpp and Magnitude. Match model and quantization where possible. Score local chat and document tasks as well as runtime metrics.",
+      "disposition": "Source reviewed, planned and untested. MIT repository. Backend, driver, release binary and model pack rights and compatibility require separate checks. Upstream release grid distinguishes Windows manual checks.",
+      "next_gate": "Pin model, pack, engine and driver. Measure first-token latency, throughput, answer quality, RAM, VRAM and disk. Verify endpoint binding, updates, cancellation and cleanup.",
+      "source_records": [
+        "inference.strata"
+      ],
+      "link_checked": "2026-12-08",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "3f72fa282604d2405e00a73c928c5076bc0c0df0"
+      ],
+      "evidence_dates": [
+        "2026-12-08"
+      ],
+      "evidence_basis": "Pinned repository documentation, license and representative source or skill metadata.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-08",
+        "reviewed_revision": "3f72fa282604d2405e00a73c928c5076bc0c0df0",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only source review.",
+        "findings": [
+          "The upstream grid separates release, machine, model and drafter settings. Treat each pairing independently.",
+          "The Windows path in the documented grid differs from the automated POSIX runner. Upstream results do not qualify the Abrams host."
+        ],
+        "evidence": [
+          {
+            "path": "README.md",
+            "url": "https://github.com/Niko1221/Strata/blob/3f72fa282604d2405e00a73c928c5076bc0c0df0/README.md"
+          },
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/Niko1221/Strata/blob/3f72fa282604d2405e00a73c928c5076bc0c0df0/LICENSE"
+          },
+          {
+            "path": "docs/RELEASE_GRID.md",
+            "url": "https://github.com/Niko1221/Strata/blob/3f72fa282604d2405e00a73c928c5076bc0c0df0/docs/RELEASE_GRID.md"
+          }
+        ],
+        "limitations": [
+          "No installation, execution, credentials or benchmark."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21401,6 +21552,22 @@
         "coco-research/coco"
       ],
       "upstream_check_scope": "Q-170 advisory workflow and host adapter"
+    },
+    {
+      "record_id": "dev.icm-architect",
+      "coverage": "December 8 pinned source intake",
+      "related_repositories": [
+        "RinDig/icm-architect"
+      ],
+      "upstream_check_scope": "Q-171 source review"
+    },
+    {
+      "record_id": "inference.strata",
+      "coverage": "December 8 pinned source intake",
+      "related_repositories": [
+        "Niko1221/Strata"
+      ],
+      "upstream_check_scope": "Q-172 source review"
     }
   ],
   "source_review_followthrough": {
