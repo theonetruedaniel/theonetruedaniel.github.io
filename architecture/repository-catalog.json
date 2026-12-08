@@ -1060,34 +1060,36 @@
       "layer": "Agent runtimes",
       "stage": "shortlisted",
       "purpose": "Desktop personal-assistant runtime with documents, connectors, scheduled work and approval/audit controls.",
-      "fit": "C/E-I / Q-60: general-assistant and component comparison alongside BO-03; Core retains grants, sources, effects and Stop.",
-      "disposition": "Source researched; planned and untested. Beta, optional sandbox/connector boundaries and exact Windows/build qualification remain open.",
-      "next_gate": "Compare Desktop and Harness separately; qualify actual Windows sandbox/installer trust, grant floors/model-review autonomy, OAuth broker/manual route egress, remote revocation, retry/effect receipts and full Stop/cost outcomes.",
+      "fit": "C/E-I / Q-60 alongside BO-03. Compare Desktop as a general assistant and Harness as a separate integration option. Core retains route, grant, effect and Stop authority.",
+      "disposition": "Source reviewed, shortlisted and untested. Desktop and Harness have separate runtime gates. Windows installer trust, egress and end-to-end Stop remain open.",
+      "next_gate": "Compare Desktop and Harness on research, documents, creative tasks and scheduled-work recovery. Test manual cloud/local selection against Abrams direct adapters. Verify exact route and egress, approvals and revocation, effect receipts, total cost and all-worker Stop.",
       "id": "andrewyng-openworker",
       "url": "https://github.com/andrewyng/openworker",
       "canonical_repository": "andrewyng/openworker",
-      "link_checked": "2026-11-09",
+      "link_checked": "2026-12-08",
       "link_state": "verified",
       "source_records": [
         "agent.openworker"
       ],
       "evidence_dates": [
         "2026-10-17",
-        "2026-11-09"
+        "2026-11-09",
+        "2026-12-08"
       ],
-      "evidence_basis": "November9 pinned source screen: README.md:17-35, README.md:104-135, coworker/providers/openrouter_auth.py:20-39, coworker/providers/openrouter_auth.py:65-74, harness/server-reference/src/agent_teams.rs:37-59, harness/server-reference/client.mjs:7-29. No installation, candidate execution, provider calls, benchmark, runtime admission or adoption. Prior measured evidence remains historical and unchanged.",
+      "evidence_basis": "December 8 pinned representative Desktop and Harness review. Covered the MIT license, model discovery, Windows sandbox, per-session model binding, team controls, revocation and streaming. No runtime testing or admission.",
       "adopted_integration": false,
       "recorded_revisions": [
         "7e20213dc88faaaaccace59461876c76e76b134a",
-        "ddb8b361bd5889703a429af8beaa804554bd858a"
+        "ddb8b361bd5889703a429af8beaa804554bd858a",
+        "83dc779b6e6f36316b4886a7ba460b687d5ae183"
       ],
       "currentness": {
-        "checked_at": "2026-11-09T09:49:04.542117+00:00",
-        "observed_head": "ddb8b361bd5889703a429af8beaa804554bd858a",
+        "checked_at": "2026-12-08T19:14:06.832542+00:00",
+        "observed_head": "83dc779b6e6f36316b4886a7ba460b687d5ae183",
         "default_branch": "main",
         "state": "changed",
         "review_required": false,
-        "scope": "Read-only remote HEAD observation; recorded_revisions and dated source evidence preserved.",
+        "scope": "Read-only upstream HEAD and representative pinned source review. Earlier source assessments are retained.",
         "source_assessment_completed": true,
         "qualification_required": true,
         "assessment_outcome": "source-screened-not-tested"
@@ -1096,55 +1098,117 @@
         "repository_id": "1306128367",
         "archived": false,
         "default_branch": "main",
-        "checked_date": "2026-11-09"
+        "checked_date": "2026-12-08"
       },
       "historical_evidence_basis": "Pinned README, security/package metadata and Windows/OpenShell sandbox docs reviewed; no installation, accounts, connectors, model calls or full audit.",
       "historical_recorded_revisions": [
         "7e20213dc88faaaaccace59461876c76e76b134a"
       ],
       "source_review": {
-        "review_date": "2026-11-09",
-        "reviewed_revision": "ddb8b361bd5889703a429af8beaa804554bd858a",
+        "review_date": "2026-12-08",
+        "reviewed_revision": "83dc779b6e6f36316b4886a7ba460b687d5ae183",
         "review_state": "source-screened-not-tested",
         "findings": [
-          "Current Desktop app Python engine and Rust/TypeScript Harness release-candidate are explicitly separate products/surfaces; do not transfer qualification between them.",
-          "Windows download is advertised but unsigned; source path requires Git Bash/WSL bootstrap and separate Windows sandbox qualification.",
-          "OpenRouter auth exchanges PKCE code then validates issued key against authenticated auth/key; cancel clears attempt/server/timer locally, which is not remote key revocation.",
-          "Reference server team creation requires control authorization and activated shared profile; reference client restricts APIs to loopback and retains request IDs across retries."
+          "Desktop is an open-beta personal assistant with a Python engine. The TypeScript and Rust Harness is a separate app integration candidate. The repository license is MIT.",
+          "Desktop supports manual cloud, local and custom endpoint selection. The model catalog can query providers for metadata, so a local-only test must account for discovery traffic as well as inference.",
+          "Harness resolves and pins an app-selected model per session. Refreshing credentials preserves that route. Team creation has separate control and activated-profile checks.",
+          "Windows downloads are documented as unsigned. The native sandbox Open mode leaves outbound access unrestricted and optional command/file containment leaves the agent loop and connectors outside.",
+          "The reference server distinguishes revocation of future commands from cancellation of accepted work. Stream detachment and cancellation have separate semantics."
         ],
         "limitations": [
-          "Representative paths only; uninspected code/dependencies remain unqualified.",
-          "Windows compatibility, resource consumption, complete egress, cancellation/Stop and total costs require bounded runtime qualification unless explicitly established by separate existing evidence."
+          "Representative pinned source review only. Exact packages, installer, dependencies and service terms remain open.",
+          "Provider calls, Windows behavior, effective egress, cancellation, effect reconciliation and total cost require runtime qualification."
         ],
-        "scope": "Human-reviewed pinned public README, rights signals and representative implementation/configuration; targeted source screen, not exhaustive security review.",
+        "scope": "Pinned documentation, MIT license and representative Desktop and Harness implementation checks.",
         "evidence": [
           {
-            "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/README.md#L17",
-            "lines": "17-35"
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/README.md#L15-L52",
+            "lines": "15-52"
           },
           {
-            "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/README.md#L104",
-            "lines": "104-135"
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/LICENSE#L1-L21",
+            "lines": "1-21"
           },
           {
-            "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/coworker/providers/openrouter_auth.py#L20",
-            "lines": "20-39"
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/docs/desktop-models.md#L3-L19",
+            "lines": "3-19"
           },
           {
-            "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/coworker/providers/openrouter_auth.py#L65",
-            "lines": "65-74"
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/coworker/providers/live_models.py#L1061-L1085",
+            "lines": "1061-1085"
           },
           {
-            "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/harness/server-reference/src/agent_teams.rs#L37",
-            "lines": "37-59"
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/docs/windows-sandbox.md#L107-L149",
+            "lines": "107-149"
           },
           {
-            "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/harness/server-reference/client.mjs#L7",
-            "lines": "7-29"
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/docs/harness/guides/providers.md#L3-L38",
+            "lines": "3-38"
+          },
+          {
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/harness/harness-sdk/src/providers.rs#L120-L201",
+            "lines": "120-201"
+          },
+          {
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/harness/server-reference/src/agent_teams.rs#L37-L60",
+            "lines": "37-60"
+          },
+          {
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/harness/server-reference/AUTHORIZATION.md#L100-L117",
+            "lines": "100-117"
+          },
+          {
+            "url": "https://github.com/andrewyng/openworker/blob/83dc779b6e6f36316b4886a7ba460b687d5ae183/docs/harness/guides/streaming.md#L170-L184",
+            "lines": "170-184"
           }
         ],
         "execution_authority": "none"
-      }
+      },
+      "prior_source_reviews": [
+        {
+          "review_date": "2026-11-09",
+          "reviewed_revision": "ddb8b361bd5889703a429af8beaa804554bd858a",
+          "review_state": "source-screened-not-tested",
+          "findings": [
+            "Current Desktop app Python engine and Rust/TypeScript Harness release-candidate are explicitly separate products/surfaces; do not transfer qualification between them.",
+            "Windows download is advertised but unsigned; source path requires Git Bash/WSL bootstrap and separate Windows sandbox qualification.",
+            "OpenRouter auth exchanges PKCE code then validates issued key against authenticated auth/key; cancel clears attempt/server/timer locally, which is not remote key revocation.",
+            "Reference server team creation requires control authorization and activated shared profile; reference client restricts APIs to loopback and retains request IDs across retries."
+          ],
+          "limitations": [
+            "Representative paths only; uninspected code/dependencies remain unqualified.",
+            "Windows compatibility, resource consumption, complete egress, cancellation/Stop and total costs require bounded runtime qualification unless explicitly established by separate existing evidence."
+          ],
+          "scope": "Human-reviewed pinned public README, rights signals and representative implementation/configuration; targeted source screen, not exhaustive security review.",
+          "evidence": [
+            {
+              "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/README.md#L17",
+              "lines": "17-35"
+            },
+            {
+              "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/README.md#L104",
+              "lines": "104-135"
+            },
+            {
+              "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/coworker/providers/openrouter_auth.py#L20",
+              "lines": "20-39"
+            },
+            {
+              "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/coworker/providers/openrouter_auth.py#L65",
+              "lines": "65-74"
+            },
+            {
+              "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/harness/server-reference/src/agent_teams.rs#L37",
+              "lines": "37-59"
+            },
+            {
+              "url": "https://github.com/andrewyng/openworker/blob/ddb8b361bd5889703a429af8beaa804554bd858a/harness/server-reference/client.mjs#L7",
+              "lines": "7-29"
+            }
+          ],
+          "execution_authority": "none"
+        }
+      ]
     },
     {
       "repository": "mvschwarz/openrig",
