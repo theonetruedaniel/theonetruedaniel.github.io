@@ -18532,7 +18532,7 @@
       "evidence_dates": [
         "2026-12-07"
       ],
-      "evidence_basis": "Pinned README, fork NOTICE, license and package metadata.",
+      "evidence_basis": "Pinned README, fork NOTICE, license and package metadata. Heretic (p-e-w/heretic) is the archived upstream. GitHub archived it on November 28, 2026. The archived upstream source at cd315cbceb0232755a1e4402ac42a5ffb10398e1 carries AGPL-3.0.",
       "adopted_integration": false,
       "source_review": {
         "review_date": "2026-12-07",
@@ -18543,7 +18543,8 @@
         "findings": [
           "The NOTICE identifies Heretic as the upstream and records the fork point. Package metadata at the inspected revision is a release candidate. Treat the source pin and any distributed artifact as separate identities.",
           "The default workflow modifies model behavior. Performance claims for modified weights do not establish behavior on Abrams tasks or suitability for an agent runtime.",
-          "The package requires Python 3.10 or newer. Actual Windows, accelerator, memory, storage and power requirements were not measured. This entry records the source as a reference only."
+          "The package requires Python 3.10 or newer. Actual Windows, accelerator, memory, storage and power requirements were not measured. This entry records the source as a reference only.",
+          "Heretic (p-e-w/heretic) is the archived upstream. GitHub archived it on November 28, 2026. The archived upstream source at cd315cbceb0232755a1e4402ac42a5ffb10398e1 carries AGPL-3.0."
         ],
         "evidence": [
           {
@@ -18561,11 +18562,29 @@
           {
             "path": "pyproject.toml",
             "url": "https://github.com/Oathbreaker-AI/oathburn/blob/b245505a302ba636b92cda2959f88cdd60a3cc4d/pyproject.toml"
+          },
+          {
+            "url": "https://github.com/p-e-w/heretic/tree/cd315cbceb0232755a1e4402ac42a5ffb10398e1"
+          },
+          {
+            "url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/LICENSE"
           }
         ],
         "limitations": [
           "Documentation and metadata review only. No install, execution, weights, upload or benchmark."
         ]
+      },
+      "upstream_reference": {
+        "repository": "p-e-w/heretic",
+        "url": "https://github.com/p-e-w/heretic/tree/cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+        "revision": "cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+        "default_branch": "master",
+        "archived": true,
+        "archive_date": "2026-11-28",
+        "review_date": "2026-12-09",
+        "license_url": "https://github.com/p-e-w/heretic/blob/cd315cbceb0232755a1e4402ac42a5ffb10398e1/LICENSE",
+        "status": "Provenance reference",
+        "execution_authority": "none"
       }
     },
     {
