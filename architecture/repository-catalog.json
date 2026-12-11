@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 326,
-  "github_repository_count": 223,
+  "registered_record_count": 327,
+  "github_repository_count": 224,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -18970,6 +18970,74 @@
           "No installation, execution, credentials or benchmark."
         ]
       }
+    },
+    {
+      "repository": "1jehuang/jcode",
+      "canonical_repository": "1jehuang/jcode",
+      "id": "1jehuang-jcode",
+      "name": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "requested_source_url": "https://github.com/1jehuang/jcode",
+      "layer": "Skills and development",
+      "stage": "shortlisted",
+      "purpose": "Native Windows coding-agent harness with model selection and agent teams.",
+      "fit": "Q-57 / H/I/J. Compare jcode on native Windows with OpenRig on WSL2 and a serial builder/reviewer on the same Abrams coding-workspace task.",
+      "disposition": "Source reviewed, planned and untested. MIT source. Windows binary trust, provider eligibility and worker isolation need qualification.",
+      "next_gate": "Check the exact Windows release, clean-profile credential isolation, permitted model selection, telemetry, independent patch acceptance, total cost, workspace recovery and Stop for every worker.",
+      "source_records": [
+        "dev.jcode"
+      ],
+      "link_checked": "2026-12-11",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "38cbe4411b9ba2bb0fa21053fb4412d208abc725"
+      ],
+      "evidence_dates": [
+        "2026-12-11"
+      ],
+      "evidence_basis": "Pinned Windows, team, provider, telemetry and license documentation.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-11",
+        "reviewed_revision": "38cbe4411b9ba2bb0fa21053fb4412d208abc725",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only pinned source review",
+        "findings": [
+          "The Windows guide documents native named pipes and process management. Authenticode signing requires release configuration.",
+          "Teams can be composed manually or spawned by the coding agent. Scope and cancellation need independent checks.",
+          "Provider documentation describes local endpoints and credential discovery from other clients. Full transcript sharing is separate from ordinary telemetry."
+        ],
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/LICENSE"
+          },
+          {
+            "path": "docs/WINDOWS.md",
+            "url": "https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/docs/WINDOWS.md#L1-L16"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/README.md#L122-L135"
+          },
+          {
+            "path": "OAUTH.md",
+            "url": "https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/OAUTH.md#L7-L24"
+          },
+          {
+            "path": "OAUTH.md",
+            "url": "https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/OAUTH.md#L347-L365"
+          },
+          {
+            "path": "TELEMETRY.md",
+            "url": "https://github.com/1jehuang/jcode/blob/38cbe4411b9ba2bb0fa21053fb4412d208abc725/TELEMETRY.md#L1-L18"
+          }
+        ],
+        "limitations": [
+          "No installation, account access, provider calls or runtime tests."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21651,6 +21719,14 @@
         "Niko1221/Strata"
       ],
       "upstream_check_scope": "Q-172 source review"
+    },
+    {
+      "record_id": "dev.jcode",
+      "coverage": "December 11 pinned source intake",
+      "related_repositories": [
+        "1jehuang/jcode"
+      ],
+      "upstream_check_scope": "Q-57 native Windows coding-workspace comparator"
     }
   ],
   "source_review_followthrough": {
