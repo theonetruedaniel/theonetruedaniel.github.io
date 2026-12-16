@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 327,
-  "github_repository_count": 224,
+  "registered_record_count": 328,
+  "github_repository_count": 225,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -19038,6 +19038,75 @@
           "No installation, account access, provider calls or runtime tests."
         ]
       }
+    },
+    {
+      "repository": "walidboulanouar/freefall",
+      "canonical_repository": "walidboulanouar/freefall",
+      "id": "walidboulanouar-freefall",
+      "name": "Freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "requested_source_url": "https://github.com/walidboulanouar/freefall",
+      "layer": "Interface and media",
+      "stage": "shortlisted",
+      "purpose": "Voice and screen assistant with local and cloud model options, dry-run previews and desktop actions.",
+      "fit": "Q-173 / I/J. Compare Freefall voice and screen workflow with the planned Jarvis path using finalized speech input and scoped desktop tools.",
+      "disposition": "Source reviewed, planned and untested. MIT source. Apple silicon is the primary platform. Windows is an unsigned preview and needs independent qualification.",
+      "next_gate": "Measure time to a useful preview and effects after revised or canceled speech. Verify final-intent gating, app-scoped capture, actual audio and screen recipients, approvals, takeover and Stop.",
+      "source_records": [
+        "agent.freefall"
+      ],
+      "link_checked": "2026-12-16",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "9f629e494186bab87a19731037c3d03981a15d91"
+      ],
+      "evidence_dates": [
+        "2026-12-16"
+      ],
+      "evidence_basis": "Pinned workflow, Windows preview, capture and routing documentation, gate source and MIT license.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-16",
+        "reviewed_revision": "9f629e494186bab87a19731037c3d03981a15d91",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only pinned source review",
+        "findings": [
+          "The documented design separates streamed planner proposals, quick decisions, and desktop execution. Test how transcript corrections invalidate pending work.",
+          "The Windows source guide defaults to dry run and describes per-app capture bound to a process instance. Qualify the exact preview artifact and test scope drift.",
+          "The Rust gate source covers deterministic rules and parity with its Python reference. Test the complete approval and Stop paths separately.",
+          "Cloud routes can receive voice, frames and application text. Check each configured speech, planner and decision recipient independently."
+        ],
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/LICENSE"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/README.md#L21-L28"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/README.md#L84-L127"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/README.md#L442-L468"
+          },
+          {
+            "path": "clients/windows/README.md",
+            "url": "https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/clients/windows/README.md#L1-L21"
+          },
+          {
+            "path": "clients/brain/gate/src/lib.rs",
+            "url": "https://github.com/walidboulanouar/freefall/blob/9f629e494186bab87a19731037c3d03981a15d91/clients/brain/gate/src/lib.rs#L1-L9"
+          }
+        ],
+        "limitations": [
+          "No installation, mic or screen capture, account access, provider calls or runtime tests."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21727,6 +21796,14 @@
         "1jehuang/jcode"
       ],
       "upstream_check_scope": "Q-57 native Windows coding-workspace comparator"
+    },
+    {
+      "record_id": "agent.freefall",
+      "coverage": "December 16 pinned source intake",
+      "related_repositories": [
+        "walidboulanouar/freefall"
+      ],
+      "upstream_check_scope": "Q-173 Jarvis voice and desktop interaction"
     }
   ],
   "source_review_followthrough": {
