@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 328,
-  "github_repository_count": 225,
+  "registered_record_count": 329,
+  "github_repository_count": 226,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -19107,6 +19107,83 @@
           "No installation, mic or screen capture, account access, provider calls or runtime tests."
         ]
       }
+    },
+    {
+      "repository": "lymvista/DeskDive",
+      "canonical_repository": "lymvista/DeskDive",
+      "id": "lymvista-deskdive",
+      "name": "DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "requested_source_url": "https://github.com/lymvista/DeskDive",
+      "layer": "Interface and media",
+      "stage": "shortlisted",
+      "purpose": "Rust desktop-control agent exposing screen observation, pointer and keyboard actions and session controls through MCP.",
+      "fit": "Q-18 / G/H. Compare DeskDive with Cua Driver/Bench and admitted desktop adapters on the same synthetic Windows tasks. Reuse Q-173 Jarvis fixtures where relevant.",
+      "disposition": "Source reviewed, planned and untested. Cargo declares MIT OR Apache-2.0. Windows release trust and mixed-DPI multi-monitor behavior need qualification.",
+      "next_gate": "Measure observation-to-action latency, task completion and resources. Verify stale observation rejection, target scope, local confirmation, physical takeover, Stop and input release, provider egress and cost on the exact Windows build.",
+      "source_records": [
+        "tool.deskdive"
+      ],
+      "link_checked": "2026-12-18",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "7b64b1cfecfab1099b7c26b4c460e9f05c746307"
+      ],
+      "evidence_dates": [
+        "2026-12-18"
+      ],
+      "evidence_basis": "Pinned README, Cargo package metadata, license files and representative MCP handler and test.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-18",
+        "reviewed_revision": "7b64b1cfecfab1099b7c26b4c460e9f05c746307",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only pinned source review",
+        "findings": [
+          "The README documents a Rust desktop client and stdio MCP interface. The published capture and Stop timings are platform-specific claims.",
+          "The MCP handler calls host.stop for session_stop. session_resume checks current state and rejects blocked state without issuing a resume command.",
+          "A source test rejects a remote confirm field. Verify the actual end-to-end approval path, including races with physical input.",
+          "The Windows archive is documented as unsigned. Mixed-DPI multi-monitor behavior has an explicit scope limitation."
+        ],
+        "evidence": [
+          {
+            "path": "LICENSE-MIT",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/LICENSE-MIT"
+          },
+          {
+            "path": "LICENSE-APACHE",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/LICENSE-APACHE"
+          },
+          {
+            "path": "Cargo.toml",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/Cargo.toml#L1-L9"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/README.md#L91-L110"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/README.md#L140-L147"
+          },
+          {
+            "path": "src/mcp.rs",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/src/mcp.rs#L436-L451"
+          },
+          {
+            "path": "src/mcp.rs",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/src/mcp.rs#L496-L512"
+          },
+          {
+            "path": "src/mcp.rs",
+            "url": "https://github.com/lymvista/DeskDive/blob/7b64b1cfecfab1099b7c26b4c460e9f05c746307/src/mcp.rs#L868-L876"
+          }
+        ],
+        "limitations": [
+          "No installation, mic or screen capture, account access, provider calls or runtime tests."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21804,6 +21881,14 @@
         "walidboulanouar/freefall"
       ],
       "upstream_check_scope": "Q-173 Jarvis voice and desktop interaction"
+    },
+    {
+      "record_id": "tool.deskdive",
+      "coverage": "December 18 pinned source intake",
+      "related_repositories": [
+        "lymvista/DeskDive"
+      ],
+      "upstream_check_scope": "Q-18 desktop-control comparator"
     }
   ],
   "source_review_followthrough": {
