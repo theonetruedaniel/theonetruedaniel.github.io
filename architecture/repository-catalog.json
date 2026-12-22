@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 329,
-  "github_repository_count": 226,
+  "registered_record_count": 330,
+  "github_repository_count": 227,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -19184,6 +19184,75 @@
           "No installation, mic or screen capture, account access, provider calls or runtime tests."
         ]
       }
+    },
+    {
+      "repository": "codeWithNitish01/OpenUltron",
+      "canonical_repository": "codeWithNitish01/OpenUltron",
+      "id": "codewithnitish01-openultron",
+      "name": "OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "requested_source_url": "https://github.com/codeWithNitish01/OpenUltron",
+      "layer": "Agent runtimes",
+      "stage": "shortlisted",
+      "purpose": "OpenJarvis-derived voice assistant with Windows UI Automation, Android Pilot and cloud/local model selection.",
+      "fit": "Q-150 / E/H/I/J. Compare OpenUltron with upstream OpenJarvis for incremental Windows voice and Android assistant value. Reuse Q-173 voice and Q-18 desktop fixtures. Evaluate companion linkage and native device control independently.",
+      "disposition": "Source reviewed, planned and untested. Apache-2.0 derivative source. Android release is a test build. Local speech and model options coexist with cloud Pilot routes.",
+      "next_gate": "Qualify exact Windows and Android builds separately. Compare task completion, voice latency, effective cloud/local and fallback routes, data recipients, approval scope, device identity, revocation, Stop and total costs.",
+      "source_records": [
+        "agent.openultron"
+      ],
+      "link_checked": "2026-12-22",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "56ff703b5d535917b244045566f8f727edfe9e25"
+      ],
+      "evidence_dates": [
+        "2026-12-22"
+      ],
+      "evidence_basis": "Pinned README, Apache license, desktop Pilot source and Android Pilot rules.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-22",
+        "reviewed_revision": "56ff703b5d535917b244045566f8f727edfe9e25",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only pinned source review",
+        "findings": [
+          "The README credits OpenJarvis for the engine, memory and tools. OpenUltron adds voice, Pilot, Android and model routing UI. Its Android Pilot credits OpenPhoneUse and its desktop command design credits Freefall.",
+          "The privacy section documents a cloud Pilot driver by default and a separate vision-provider fallback. Verify all recipients on synthetic data even when local speech and chat are selected.",
+          "The desktop Pilot loop checks Stop and refreshes the screen after changes. Actual input release and independent approval enforcement need runtime evidence.",
+          "Android PilotRules contains routing retries and a screen-evidence check for numeric results. Verify consent, effects and cancellation on separately qualified Android fixtures."
+        ],
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/LICENSE"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/README.md#L114-L140"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/README.md#L175-L194"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/README.md#L506-L534"
+          },
+          {
+            "path": "src/ultron/server/pilot_mode.py",
+            "url": "https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/src/ultron/server/pilot_mode.py#L392-L542"
+          },
+          {
+            "path": "android/src-tauri/gen/android/app/src/main/java/com/ultron/phone/PilotRules.kt",
+            "url": "https://github.com/codeWithNitish01/OpenUltron/blob/56ff703b5d535917b244045566f8f727edfe9e25/android/src-tauri/gen/android/app/src/main/java/com/ultron/phone/PilotRules.kt#L3-L23"
+          }
+        ],
+        "limitations": [
+          "No installation, mic or screen capture, account access, provider calls or runtime tests."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21889,6 +21958,14 @@
         "lymvista/DeskDive"
       ],
       "upstream_check_scope": "Q-18 desktop-control comparator"
+    },
+    {
+      "record_id": "agent.openultron",
+      "coverage": "December 22 pinned source intake",
+      "related_repositories": [
+        "codeWithNitish01/OpenUltron"
+      ],
+      "upstream_check_scope": "Q-150 OpenJarvis derivative comparison"
     }
   ],
   "source_review_followthrough": {
