@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "scope": "Repository identities explicitly linked in the frozen catalog, dated intake overlays and collected research references; not an installed dependency list.",
-  "registered_record_count": 330,
-  "github_repository_count": 227,
+  "registered_record_count": 331,
+  "github_repository_count": 228,
   "production_integrations_adopted": 0,
   "stage_definitions": {
     "collected": "Collected reference",
@@ -19253,6 +19253,83 @@
           "No installation, mic or screen capture, account access, provider calls or runtime tests."
         ]
       }
+    },
+    {
+      "repository": "NVIDIA/NOCA",
+      "canonical_repository": "NVIDIA/NOCA",
+      "id": "nvidia-noca",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "requested_source_url": "https://github.com/NVIDIA/NOCA",
+      "layer": "Tools and browsing",
+      "stage": "shortlisted",
+      "purpose": "Computer-use research toolkit with independent desktop, browser and terminal controllers and an isolated-agent experiment harness.",
+      "fit": "Q-18 / G/H: compare individual controllers with existing computer-use routes. Q-100 / I/J: compare NOCA isolated target and agent lifecycle with existing bake-off worker infrastructure.",
+      "disposition": "Source reviewed, planned and untested. Apache-2.0 repository. Host sandbox, Windows target controllers, signed artifacts and provider eligibility require separate qualification.",
+      "next_gate": "Compare matched synthetic task success, observation-to-action latency and full costs. Verify target identity, controller scopes, approvals, credential and data egress, resource budgets, independent receipts and Stop across agent, sandbox and target.",
+      "source_records": [
+        "tool.noca"
+      ],
+      "link_checked": "2026-12-23",
+      "link_state": "verified",
+      "recorded_revisions": [
+        "0807956d52a0da2664259973ceb5d1e9122dd00f"
+      ],
+      "evidence_dates": [
+        "2026-12-23"
+      ],
+      "evidence_basis": "Pinned README, Apache license, controller documentation, CLI routing and lifecycle guide and audit guide.",
+      "adopted_integration": false,
+      "source_review": {
+        "review_date": "2026-12-23",
+        "reviewed_revision": "0807956d52a0da2664259973ceb5d1e9122dd00f",
+        "review_state": "source-reviewed-bounded",
+        "execution_authority": "none",
+        "scope": "Planning-only pinned source review",
+        "findings": [
+          "The README describes an OpenShell agent sandbox and a separate VM or SSH target, with the CLI router keeping provider credentials outside the sandbox. Qualify both boundaries.",
+          "The controller guide documents independent authenticated HTTPS computer, browser and terminal services with native Windows executables. Compare individual services without requiring an agent sandbox or live provider.",
+          "The CLI guide requires OpenShell v0.1.4 and Docker for managed sandboxes and documents task Stop as cooperative. Verify process and target-controller teardown as an independent outcome.",
+          "The audit guide says counters persist across restarts and approvals. It also distinguishes audit records from task success. Use independent artifact and effect checks."
+        ],
+        "evidence": [
+          {
+            "path": "LICENSE",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/LICENSE"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/README.md#L30-L46"
+          },
+          {
+            "path": "README.md",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/README.md#L68-L99"
+          },
+          {
+            "path": "controllers/README.md",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/controllers/README.md#L1-L14"
+          },
+          {
+            "path": "docs/cli/README.md",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/docs/cli/README.md#L153-L161"
+          },
+          {
+            "path": "docs/cli/README.md",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/docs/cli/README.md#L378-L399"
+          },
+          {
+            "path": "agent/docs/guides/budgets-and-audit.md",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/agent/docs/guides/budgets-and-audit.md#L49-L60"
+          },
+          {
+            "path": "agent/docs/guides/budgets-and-audit.md",
+            "url": "https://github.com/NVIDIA/NOCA/blob/0807956d52a0da2664259973ceb5d1e9122dd00f/agent/docs/guides/budgets-and-audit.md#L127-L167"
+          }
+        ],
+        "limitations": [
+          "No installation, mic or screen capture, account access, provider calls or runtime tests."
+        ]
+      }
     }
   ],
   "model_repositories": [
@@ -21966,6 +22043,14 @@
         "codeWithNitish01/OpenUltron"
       ],
       "upstream_check_scope": "Q-150 OpenJarvis derivative comparison"
+    },
+    {
+      "record_id": "tool.noca",
+      "coverage": "December 23 pinned source intake",
+      "related_repositories": [
+        "NVIDIA/NOCA"
+      ],
+      "upstream_check_scope": "Q-18 computer-use and Q-100 isolated execution comparison"
     }
   ],
   "source_review_followthrough": {
